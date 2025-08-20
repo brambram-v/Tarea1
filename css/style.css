@@ -1,0 +1,43 @@
+*{ padding: 0px; margin: 0px; border: 0px;}
+.caja1{
+    background-color: rgb(125, 226, 43);
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+}
+.caja2{
+    background-color: rgb(69, 231, 236);
+    padding: 10px;
+    margin: 10px;
+}
+.caja3{
+    background-color: rgb(166, 161, 196);
+    padding: 10px;
+    margin: 10px;
+}
+.caja1-1{
+    background-color: rgb(228, 160, 13);
+}
+.hijo{
+background-color: rgb(17, 0, 255);
+padding: 25px;
+}
+.nieto{
+background-color: rgb(255, 230, 0);
+padding: 25px;
+}
+.bisnieto{
+background-color: rgb(255, 0, 221);
+padding: 25px;
+}
+.tataranieto{
+background-color: rgb(255, 0, 0);
+padding: 25px;
+}
+.polvo{
+background-color: rgb(255, 81, 0);
+padding: 25px;
+}
+p{
+    text-align: center;
+}
